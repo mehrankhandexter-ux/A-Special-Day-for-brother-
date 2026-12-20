@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Ehtisham-ul-Haq ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #100c19;
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+#intro {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    background: radial-gradient(circle, #39203c, #100c19 70%);
+}
+
+.small {
+    color: #f4c978;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.gift {
+    font-size: 105px;
+    cursor: pointer;
+    animation: bounce 1.5s infinite;
+    filter: drop-shadow(0 0 20px #ffb9db);
+}
+
+@keyframes bounce {
+    50% { transform: translateY(-15px); }
+}
+
+h1 {
+    color: #f8d58c;
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+.open-btn {
+    margin-top: 25px;
+    padding: 14px 32px;
+    background: linear-gradient(45deg, #bd8740, #ffe2a0);
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    color: #241525;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#main {
+    display: none;
+    padding: 55px 20px;
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #432440, #100c19 65%);
+}
+
+.heart {
+    color: #ff8fbd;
+    font-size: 30px;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    50% { transform: scale(1.3); }
+}
+
+.name {
+    font-size: 38px;
+    color: #ffda9b;
+    margin: 20px 0;
+    text-shadow: 0 0 20px #d89b4d;
+}
+
+.subtitle {
+    color: #f8c5dc;
+    font-size: 18px;
+    margin: 15px;
+}
+
+.cake {
+    font-size: 100px;
+    margin: 35px 0;
+    animation: bounce 2s infinite;
+}
+
+.message {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 28px 22px;
+    border: 1px solid #d8ad70;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.06);
+    line-height: 1.9;
+    color: #f8e6d6;
+    font-size: 17px;
+}
+
+.section-title {
+    color: #f6d18e;
+    margin: 45px 0 20px;
+    font-size: 25px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    max-width: 550px;
+    margin: auto;
+}
+
+.gallery img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 2px solid #d9ad72;
+}
+
+.final {
+    margin: 50px auto 20px;
+    color: #f7d18d;
+    font-size: 24px;
+    line-height: 1.7;
+}
+
+.footer {
+    color: #b9a8ba;
+    font-size: 13px;
+    margin: 35px 0 10px;
+}
+
+.confetti {
+    position: fixed;
+    top: -15px;
+    z-index: 99;
+    pointer-events: none;
+    animation: fall 4s linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width:400px) {
+    .name { font-size: 29px; }
+    .gallery img { height: 150px; }
+}
+</style>
+</head>
+
+<body>
+
+<section id="intro">
+    <p class="small">A LITTLE SURPRISE FOR SOMEONE SPECIAL</p>
+
+    <div class="gift" onclick="openGift()">🎁</div>
+
+    <h1>Hey Ehtisham!</h1>
+
+    <p>You have a special surprise waiting for you ❤️</p>
+
+    <button class="open-btn" onclick="openGift()">
+        OPEN YOUR SURPRISE ✨
+    </button>
+</section>
+
+<section id="main">
+
+    <div class="heart">♥ ♥ ♥</div>
+
+    <p class="small">TODAY IS ALL ABOUT YOU</p>
+
+    <h1>Happy Birthday</h1>
+
+    <div class="name">Ehtisham-ul-Haq</div>
+
+    <p class="subtitle">
+        May your special day be filled with love and happiness!
+    </p>
+
+    <div class="cake">🎂</div>
+
+    <h2 class="section-title">A Special Message For You ❤️</h2>
+
+    <div class="message">
+        Dear Ehtisham-ul-Haq,
+
+        <br><br>
+
+        Some people make life more beautiful just by being
+        a part of it, and you are one of those special people.
+
+        <br><br>
+
+        May Allah bless you with endless happiness,
+        good health, success and peace.
+
+        May all your dreams come true and may every
+        new chapter of your life bring beautiful moments.
+
+        <br><br>
+
+        Always keep smiling, keep shining and never
+        stop believing in yourself.
+
+        <br><br>
+
+        You deserve all the happiness in the world!
+
+        <br><br>
+
+        <strong>Happy Birthday, Ehtisham! ❤️</strong>
+    </div>
+
+    <h2 class="section-title">Beautiful Memories 📸</h2>
+
+    <div class="gallery">
+        <img src="photo1.jpg" alt="Memory 1">
+        <img src="photo2.jpg" alt="Memory 2">
+        <img src="photo3.jpg" alt="Memory 3">
+        <img src="photo4.jpg" alt="Memory 4">
+    </div>
+
+    <div class="final">
+        Keep Smiling 😊
+        <br>
+        Keep Shining ✨
+        <br>
+        Stay Blessed ❤️
+    </div>
+
+    <p class="footer">
+        Made with love, just for Ehtisham-ul-Haq.
+    </p>
+
+</section>
+
+<audio id="music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+function openGift() {
+
+    document.getElementById("intro").style.display = "none";
+
+    document.getElementById("main").style.display = "block";
+
+    const music = document.getElementById("music");
+
+    music.play().catch(() => {
+        console.log("Music could not start.");
+    });
+
+    celebrate();
+
+    window.scrollTo(0,0);
+}
+
+function celebrate() {
+
+    const symbols = ["✨", "💖", "🎉", "⭐", "💕", "🎊"];
+
+    for (let i = 0; i < 65; i++) {
+
+        let item = document.createElement("div");
+
+        item.className = "confetti";
+
+        item.innerHTML =
+            symbols[Math.floor(Math.random() * symbols.length)];
+
+        item.style.left = Math.random() * 100 + "vw";
+
+        item.style.fontSize = (15 + Math.random() * 20) + "px";
+
+        item.style.animationDuration = (2 + Math.random() * 4) + "s";
+
+        document.body.appendChild(item);
+
+        setTimeout(() => item.remove(), 6000);
+    }
+}
+
+</script>
+
+</body>
+</html>
